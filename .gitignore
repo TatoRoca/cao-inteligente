@@ -1,0 +1,6 @@
+# No publicar en GitHub
+# Lanzador local de macOS (servidor en vivo) — no sirve en la web
+*.command
+*.bak
+.DS_Store
+page.html

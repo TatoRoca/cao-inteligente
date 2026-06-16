@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>CAO Inteligente · Noxis AI</title>
+<meta name="description" content="CAO Inteligente — el gremio más cerca de sus afiliados. Demo, presentación y propuesta."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"/>
+<style>
+:root{--gold:#C9A24B}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,-apple-system,sans-serif;color:#fff;min-height:100vh;
+  background:radial-gradient(120% 60% at 50% 0%,#155f43 0%,#0e4d37 42%,#0a3b2a 100%);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;padding:40px 20px;text-align:center}
+.emblem{width:118px;height:118px;background:#fdfcf6;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  box-shadow:0 16px 40px rgba(0,0,0,.35),inset 0 0 0 2px rgba(201,162,75,.5);margin-bottom:22px}
+.emblem img{width:74%;height:74%;object-fit:contain}
+.kicker{font-family:'Space Grotesk',sans-serif;font-size:11.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
+h1{font-family:'Space Grotesk',sans-serif;font-size:clamp(30px,7vw,46px);font-weight:700;margin:9px 0 2px;letter-spacing:-.5px}
+h1 i{color:var(--gold);font-style:italic;font-weight:600}
+p.sub{color:#cfe6d8;max-width:440px;margin:8px auto 30px;line-height:1.5;font-size:15px}
+.cards{display:grid;gap:13px;width:100%;max-width:390px}
+a.card{display:flex;align-items:center;gap:14px;text-decoration:none;background:rgba(255,255,255,.07);
+  border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:15px 18px;color:#fff;text-align:left;transition:.18s ease}
+a.card:hover{background:rgba(255,255,255,.13);border-color:var(--gold);transform:translateY(-2px)}
+a.card .ic{width:42px;height:42px;flex:0 0 auto;border-radius:11px;background:rgba(201,162,75,.16);color:var(--gold);
+  display:grid;place-items:center}
+a.card .ic svg{width:21px;height:21px;stroke:currentColor;stroke-width:1.9;fill:none;stroke-linecap:round;stroke-linejoin:round}
+a.card .t{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:16px}
+a.card .d{font-size:12.5px;color:#bcd6c8;margin-top:1px}
+a.card.primary{background:var(--gold);border-color:var(--gold)}
+a.card.primary .t,a.card.primary .d{color:#23341f}
+a.card.primary .ic{background:rgba(0,0,0,.12);color:#23341f}
+a.card.primary:hover{filter:brightness(1.05);border-color:#fff}
+footer{margin-top:32px;font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:#8fb3a2}
+footer b{color:var(--gold);font-weight:700}
+</style>
+</head>
+<body>
+  <div class="emblem"><img src="logo-emblem.png" alt="Escudo de la Cámara Agropecuaria del Oriente"/></div>
+  <div class="kicker">Cámara Agropecuaria del Oriente</div>
+  <h1>CAO <i>Inteligente</i></h1>
+  <p class="sub">El gremio, más cerca de sus 70.000 afiliados. El productor reporta, el Directorio actúa, el afiliado lo ve.</p>
+  <div class="cards">
+    <a class="card primary" href="cao-inteligente.html">
+      <span class="ic"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor" stroke="none"/></svg></span>
+      <span><div class="t">Ver la demo en vivo</div><div class="d">Línea del Productor + Panel del Directorio</div></span>
+    </a>
+    <a class="card" href="presentacion.html">
+      <span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span>
+      <span><div class="t">Presentación</div><div class="d">15 diapositivas · navegá con flechas</div></span>
+    </a>
+    <a class="card" href="propuesta.html">
+      <span class="ic"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></span>
+      <span><div class="t">Propuesta</div><div class="d">Documento A4 · imprimir o guardar PDF</div></span>
+    </a>
+  </div>
+  <footer>Iniciativa técnica de <b>Noxis&nbsp;AI</b></footer>
+</body>
+</html>
