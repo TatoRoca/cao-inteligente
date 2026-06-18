@@ -4,3 +4,12 @@
 *.bak
 .DS_Store
 page.html
+
+# INTERNO — precios y notas que NUNCA deben llegar al sitio público
+INTERNO/
+*precio*
+*PRECIO*
+*precios*
+
+# Artefacto local del QR (ya va incrustado como base64 en el deck)
+qr-*.png
